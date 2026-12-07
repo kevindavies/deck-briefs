@@ -1,5 +1,5 @@
 ---
-deck_brief: 0.2
+deck_brief: 0.3
 title: "Quarterly operations review"
 organisation: Example Ltd (fictional)
 deck: this presentation
