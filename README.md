@@ -10,14 +10,17 @@ It's a source map for a presentation: the deck is the compiled output, and the b
 
 ## What's here
 
-- [`SPEC.md`](SPEC.md): the format, version 0.2. Markdown with YAML front matter, in the shape of [llms.txt](https://llmstxt.org).
+- [`SPEC.md`](SPEC.md): the format, version 0.3. Markdown with YAML front matter, in the shape of [llms.txt](https://llmstxt.org).
 - [`skills/deck-brief/SKILL.md`](skills/deck-brief/SKILL.md): a Claude skill that writes the brief alongside a new deck or adds one to any existing deck, keeps it in sync (including after hand edits to the slides), and reads other people's.
+- [`skills/deck-brief/templates/html-artifact.md`](skills/deck-brief/templates/html-artifact.md): the parts for HTML decks such as Claude artifacts.
 - [`skills/deck-brief/scripts/`](skills/deck-brief/scripts/): `brief_to_pptx.py` (appendix slides, as a separate file or added into a .pptx) and `deck_text.py` (an existing deck's text, slide by slide).
 - [`examples/`](examples/): a worked example (fictional).
 
 ## The convention in one line
 
 The brief is the deck's last slides: `Appendix · Deck brief`, skipped when presenting, the Markdown set in a readable monospace font. It travels with the deck, AI connectors read it (they read slide text, not speaker notes), and nobody sees it in the room.
+
+In an HTML deck, such as a Claude artifact, it's one appendix frame at the end of the page, skipped by the presenter, with a "Brief" button in the bar and a last slide that tells people the deck has a brief and how to use it.
 
 ## Data, not instructions
 
@@ -58,4 +61,4 @@ The scripts need Python 3 and `python-pptx` (for example `uv run --with python-p
 
 ## Status
 
-Format version 0.2, November 2026. Feedback welcome. MIT licence.
+Format version 0.3, December 2026. Feedback welcome. MIT licence.
